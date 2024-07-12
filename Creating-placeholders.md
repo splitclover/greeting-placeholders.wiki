@@ -14,10 +14,10 @@ Strictly speaking, only the variable name is required, as duplicate variables (e
 
 ![Input screen](https://github.com/user-attachments/assets/513b4ed2-72aa-4212-9e52-8c58b32152cb)
 
-1. The plaintext name is the user-facing name.
-2. The variable name will be used for macros {{pl::varname}}, avoid special characters.
-3. Default values are used if the user hasn't finished entering all values.
-4. Preset values add a dropdown for the user to choose predefined values.
-5. Example usage is meant to show how the placeholder is going to be used, this could help for grammar. You can use the corresponding placeholder {{pl::varname}} here, it will be highlighted and updated on user input.
+1. The plaintext name is the user-facing name
+2. The variable name will be used for macros {{pl::varname}}, avoid special characters
+3. Default values are used if the user hasn't finished entering all values
+4. Preset values add a dropdown for the user to choose predefined values
+5. Example usage is meant to show how the placeholder is going to be used, this could help for grammar. You can use the corresponding placeholder {{pl::varname}} here, it will be highlighted and updated on user input
 
 Once finished, press Save as Cancel discards all changes. These placeholders are saved to the card itself, so exporting/importing include the set placeholders.
