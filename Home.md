@@ -16,7 +16,7 @@ Placeholders are one-time variables that you can define for each character card.
 
    "Hello, {{pl::nickname}}! How are you today?"
 
-3. **Starting a New Chat**: When you start a new chat with a character that has placeholders, you'll be prompted to fill in the values for each placeholder before the conversation begins.
+3. Include a button to prompt the user to fill in placeholders. {{plbutton}} shows all entries, if you want to select placeholders based on groups use {{plbutton::1,2,39}}
 
 ## Best Practices
 
